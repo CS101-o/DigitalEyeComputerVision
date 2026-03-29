@@ -1044,7 +1044,7 @@ if __name__ == "__main__":
         'visualize': visualize,
         'train': train,
         'demo': demo,
-        'gif_demo': gif_demo(),
+        'gif_demo': gif_demo,
     }
     valid = list(cmds.keys()) + ['all']
 
